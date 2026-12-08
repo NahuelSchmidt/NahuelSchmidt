@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/nahuel.jpg" width="150" alt="Nahuel Schmidt" style="border-radius:50%" />
+<img src="assets/nahuel.png" width="150" alt="Nahuel Schmidt" />
 
 # Hi, I'm Nahuel 👋
 
