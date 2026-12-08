@@ -58,21 +58,14 @@ Information Systems Engineering student at UTN · La Plata, Argentina 🇦🇷
       <a href="https://www.turnify.pro/">Live site</a> · <a href="https://github.com/NahuelSchmidt/Saas-TurnosYa">Early version (code)</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/NahuelSchmidt/ERP-C"><img src="assets/erp.jpg" alt="ERP-C" /></a>
-      <h4><a href="https://github.com/NahuelSchmidt/ERP-C">ERP-C</a></h4>
-      Multi-tenant ERP for small businesses: invoicing, inventory, purchasing, treasury and reports.<br/>
-      <sub>Next.js 16 · React 19 · Prisma · NextAuth</sub><br/>
-      <a href="https://erp-c.vercel.app/">Live demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://stock-ventas.vercel.app/"><img src="assets/folium.jpg" alt="Folium" /></a>
       <h4><a href="https://stock-ventas.vercel.app/">Folium</a></h4>
       Inventory and sales for retail: point of sale, cash register, suppliers and an online catalog that reserves stock automatically.<br/>
       <sub>Next.js · TypeScript · PostgreSQL</sub><br/>
       <a href="https://stock-ventas.vercel.app/">Live demo</a> · <sub>private repo</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/NahuelSchmidt/Insumos-Mana-Web"><img src="assets/mana.jpg" alt="Insumos Mana" /></a>
       <h4><a href="https://github.com/NahuelSchmidt/Insumos-Mana-Web">Insumos Mana</a></h4>
